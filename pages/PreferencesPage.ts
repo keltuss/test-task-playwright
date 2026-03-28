@@ -1,4 +1,4 @@
-import { Page, Locator } from '@playwright/test';
+import {Page, Locator} from '@playwright/test';
 
 export class PreferencesPage {
     readonly page: Page;
@@ -30,7 +30,7 @@ export class PreferencesPage {
 
     async changeLanguage(languageText: string) {
         await this.languageDropdown.click();
-        await this.page.getByRole('option', { name: languageText }).click();
+        await this.page.getByRole('option', {name: languageText}).click();
     }
 
     async save() {

@@ -77,6 +77,7 @@ npm install
 
 # 2. Create .env file
 WIKI_USERNAME=your_username
+
 WIKI_PASSWORD=your_password
 
 # 3. Run tests
